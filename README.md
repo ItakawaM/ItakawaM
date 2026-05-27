@@ -17,7 +17,13 @@ Go library and CLI for classical cryptography and cryptanalysis — historical c
 
 Statistical analysis tool for Docker container startup times using regression modeling and interactive visualizations.
 
-**Stack:** `Go` • `Gonum` • `TypeScript` •  `Svelte` • `Apache ECharts`
+**Stack:** `Go` • `Gonum` • `TypeScript` • `Svelte` • `Apache ECharts`
+
+### [NP-Tennis](https://github.com/Nazvu-prydumayemo)
+
+A distributed tennis court reservation system featuring a sleek terminal-based frontend.
+
+**Stack:** `Python` • `Textual`
 
 ## ☕ stats
 <div align="center">
