@@ -1,7 +1,9 @@
-# Hello, I am Itakawa!
+# hello, I am Itakawa!
 
 > [!IMPORTANT]
 > Open to Work and Collaboration
+
+## about me
 
 Studying cybersecurity, observability engineering and experimenting with Go (The Programming Language).
 
@@ -9,7 +11,7 @@ I might start a blog or something...
 
 ---
 
-## 📦 projects 
+## 📦 last projects 
 
 
 ### [gophpipe](https://github.com/ItakawaM/gophpipe)
@@ -43,18 +45,6 @@ A from-scratch Go implementation of the AES (FIPS 197) and DES (FIPS 46-3) block
 Golang implementaton of X-Wing, a general-purpose post-quantum/traditional hybrid key encapsulation mechanism (PQ/T KEM) built on X25519 and ML-KEM-768.
 
 **Stack:** `Go`
-
-### [docker-time-analysis](https://github.com/ItakawaM/docker-time-analysis)
-
-Statistical analysis tool for Docker container startup times using regression modeling and interactive visualizations.
-
-**Stack:** `Go` `Gonum` • `TypeScript` • `Svelte` • `Apache ECharts`
-
-### [NP-Tennis](https://github.com/Nazvu-prydumayemo)
-
-A distributed tennis court reservation system featuring a terminal-based frontend and admin dashboard.
-
-**Stack:** `Python` • `Textual`
 
 ## ☕ stats
 <div align="center">
